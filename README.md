@@ -1,7 +1,14 @@
 # SIM Relay — SideStore source
 
 Public mirror for installing/updating the SIM Relay iPhone client from SideStore/AltStore.
-The app source code lives in a private repo; only this source file, icon and release IPA are public.
+The app source code lives in a private repo; only this source file, icon, release IPA/APK
+and the web client (`docs/`, served by GitHub Pages) are public.
+
+## Web client (browser handset, v1.6.0)
+**https://saimsuhailqu.github.io/sim-relay-source/** — calls + SMS through your gateway
+phone from any browser (PC, iPhone 7 Linux browser), no install. Pair by scanning/pasting
+the gateway QR payload or typing code + secret. End-to-end encrypted (protocol v2);
+pairing is stored only in your browser.
 
 ## Add in SideStore
 1. Open SideStore → **Sources** tab
@@ -14,8 +21,8 @@ The Android gateway APK for the SIM phone (Galaxy S8) is installed separately.
 
 ## Android gateway APK (SIM phone, e.g. Galaxy S8)
 
-Direct download (v1.2.0, 1,073,020 bytes):
-https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.2.0/sim-relay-gateway.apk
+Direct download (v1.6.0, 1,139,666 bytes):
+https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.0/sim-relay-gateway.apk
 
 Install steps:
 1. Open the link above on the Android phone (or copy the APK over) and download `sim-relay-gateway.apk`
