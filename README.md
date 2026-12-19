@@ -14,14 +14,15 @@ The Android gateway APK for the SIM phone (Galaxy S8) is installed separately.
 
 ## Android gateway APK (SIM phone, e.g. Galaxy S8)
 
-Direct download (v1.1.1, 918,037 bytes):
-https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.1.1/sim-relay-gateway.apk
+Direct download (v1.2.0, 1,073,020 bytes):
+https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.2.0/sim-relay-gateway.apk
 
 Install steps:
 1. Open the link above on the Android phone (or copy the APK over) and download `sim-relay-gateway.apk`
 2. Tap the downloaded file; allow "Install unknown apps" for the browser/files app if Android asks
 3. Install, open **SIM Relay Gateway**, grant every permission it asks for (phone, SMS, contacts, microphone, notifications)
-4. Allow the battery-optimization exemption when prompted so the gateway stays alive
+4. Tap **"Set as default phone app"** and accept — required for answer/reject/end call to work
+5. Allow the battery-optimization exemption when prompted so the gateway stays alive
 5. Note the pairing code and IP shown on the gateway screen — enter them in the iPhone client Settings and connect
 
 Keep the gateway phone on charge with the SIM in it; it must stay on and online for calls/SMS to relay.
