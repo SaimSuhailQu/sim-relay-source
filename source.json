@@ -11,16 +11,25 @@
    "bundleIdentifier": "com.simrelay.simRelayClient",
    "developerName": "Saim Suhail",
    "subtitle": "Your SIM number on a non-PTA iPhone",
-   "version": "1.6.5",
-   "versionDate": "2026-12-21",
-   "versionDescription": "SIM Relay v1.6.5 \u2014 v1.6.4 capture supervisor plus test-tone gate: gateway Send test tone to iPhone (1kHz, bypasses call capture; tone heard + call silent = S8 capture blocked, tone silent = return path/iPhone playback bug), audio-focus request, iOS route logging. Update BOTH gateway APK on S8 and iPhone client. Never install v1.1.4 / v1.3.3.",
-   "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.5/sim-relay-client.ipa",
+   "version": "1.6.6",
+   "versionDate": "2026-12-22",
+   "versionDescription": "SIM Relay v1.6.6 \u2014 Paste pairing from iPhone 7 gateway: Settings \u2192 Pairing \u2192 Paste & connect parses the gateway pairing payload, saves it with secret and auto-connects. Fixes code-only pairing verification drops. Update iPhone client via SideStore. Never install v1.1.4 / v1.3.3.",
+   "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.6/sim-relay-client.ipa",
    "localizedDescription": "Use your SIM number on a non-PTA iPhone through a PTA-approved Android phone holding the SIM. Calls, SMS incl. OTPs, contacts and call log relay over Wi-Fi or internet. The SIM stays in the Android phone; the iPhone never registers on the mobile network.",
    "iconURL": "https://raw.githubusercontent.com/SaimSuhailQu/sim-relay-source/main/icon.png",
    "tintColor": "3CDC78",
-   "size": 7401951,
+   "size": 7402645,
    "minOSVersion": "13.0",
    "versions": [
+    {
+     "version": "1.6.6",
+     "buildVersion": "30",
+     "date": "2026-12-22T09:19:17Z",
+     "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.6/sim-relay-client.ipa",
+     "size": 7402645,
+     "minOSVersion": "13.0",
+     "localizedDescription": "SIM Relay v1.6.6 \u2014 Paste pairing from iPhone 7 gateway: Settings \u2192 Pairing \u2192 Paste & connect parses the gateway pairing payload, saves it with secret and auto-connects. Fixes code-only pairing verification drops. Update iPhone client via SideStore. Never install v1.1.4 / v1.3.3."
+    },
     {
      "version": "1.6.5",
      "buildVersion": "29",
@@ -250,6 +259,16 @@
   }
  ],
  "news": [
+  {
+   "title": "SIM Relay v1.6.6 \u2014 paste pairing & connect",
+   "identifier": "release-v1.6.6",
+   "caption": "SIM Relay v1.6.6 \u2014 Paste pairing from iPhone 7 gateway: Settings \u2192 Pairing \u2192 Paste & connect parses the gateway pairing payload, saves it with secret and auto-connects. Fixes code-only pairing verification drops. Update iPhone client via SideStore. Never install v1.1.4 / v1.3.3.",
+   "date": "2026-12-22T09:19:17Z",
+   "tintColor": "3CDC78",
+   "notify": true,
+   "url": "https://github.com/SaimSuhailQu/sim-relay-source/releases/tag/v1.6.6",
+   "appID": "com.simrelay.simRelayClient"
+  },
   {
    "title": "SIM Relay v1.5.0 \u2014 calling, SMS, smart rules, shop mode",
    "identifier": "release-v1.5.0",
