@@ -1,15 +1,15 @@
 Package: com.simrelay.iphone7gateway
-Version: 0.5.5
+Version: 0.5.6
 Architecture: iphoneos-arm64
 Maintainer: Saim Suhail
 Author: Saim Suhail
 Section: Tweaks
 Name: SIM Relay iPhone 7 Gateway
-Description: SIM Relay gateway tweak for jailbroken iPhone 7 (Dopamine rootless): call control + audio hooks, root helper, Python bridge. Install/update from Sileo.
+Description: SIM Relay gateway tweak for jailbroken iPhone 7 (Dopamine rootless): call control + audio hooks, root helper, Python bridge 0.3.0 (TCP, graceful commands, secret rotated on install). Install/update from Sileo, then re-pair XS.
 Depends: ellekit, python3
-Filename: debs/com.simrelay.iphone7gateway_0.5.5_iphoneos-arm64.deb
-Size: 21318
-MD5sum: 1e5b27d30782b261c685a4ee730f87be
-SHA1: c8905041d0164ba01922e67b56bc09229c7c0c26
-SHA256: be5ad600cd8b11d60a96b703776c80df56f660bb1063d3c10966dc4a51c4eea4
+Filename: debs/com.simrelay.iphone7gateway_0.5.6_iphoneos-arm64.deb
+Size: 40084
+MD5sum: 77f96c24b77436682ff7c4d4cd26e4cf
+SHA1: 5289ecbfa25c44cdedbb6a3bcf2d4a05c41036b0
+SHA256: 0d97e0297a3095ca1a50e7abb0f6f3d859b8ed39bc9220ebd8e659c51403656f
 
