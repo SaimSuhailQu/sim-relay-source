@@ -11,16 +11,25 @@
       "bundleIdentifier": "com.simrelay.simRelayClient",
       "developerName": "Saim Suhail",
       "subtitle": "Your SIM number on a non-PTA iPhone",
-      "version": "1.6.18",
+      "version": "1.6.19",
       "versionDate": "2026-12-23",
-      "versionDescription": "Down0/up0 fix: status0 no longer ends call while tel dial settling, mic hardware-format tap. Use gateway v0.5.7/deb 0.6.7.",
-      "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.18/sim-relay-client-v1.6.18.ipa",
+      "versionDescription": "Bzumm fix: anti-aliased 48k decimation, native 16k units preferred, exact 640B framing, earpiece default, easy voice tests (hear tone/loopback). Use gateway v0.5.8/deb 0.6.8.",
+      "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.19/sim-relay-client-v1.6.19.ipa",
       "localizedDescription": "Use your SIM number on a non-PTA iPhone through a PTA-approved Android phone holding the SIM. Calls, SMS incl. OTPs, contacts and call log relay over Wi-Fi or internet. The SIM stays in the Android phone; the iPhone never registers on the mobile network.",
       "iconURL": "https://raw.githubusercontent.com/SaimSuhailQu/sim-relay-source/main/icon.png",
       "tintColor": "3CDC78",
-      "size": 7407362,
+      "size": 7410322,
       "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "1.6.19",
+          "buildVersion": "43",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.19/sim-relay-client-v1.6.19.ipa",
+          "size": 7410322,
+          "minOSVersion": "13.0",
+          "localizedDescription": "Bzumm fix: anti-aliased 48k decimation, native 16k units preferred, exact 640B framing, earpiece default, easy voice tests (hear tone/loopback). Use gateway v0.5.8/deb 0.6.8."
+        },
         {
           "version": "1.6.18",
           "buildVersion": "42",
@@ -322,6 +331,15 @@
     }
   ],
   "news": [
+    {
+      "title": "SIM Relay v1.6.19",
+      "identifier": "v1.6.19",
+      "caption": "Bzumm fix: anti-aliased 48k decimation, native 16k units preferred, exact 640B framing, earpiece default, easy voice tests (hear tone/loopback). Use gateway v0.5.8/deb 0.6.8.",
+      "date": "2026-12-23",
+      "tintColor": "3CDC78",
+      "notify": true,
+      "url": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.19/sim-relay-client-v1.6.19.ipa"
+    },
     {
       "title": "SIM Relay v1.6.18",
       "identifier": "v1.6.18",

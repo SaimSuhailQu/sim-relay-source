@@ -4,6 +4,22 @@ Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
 Author: SaimSuhailQu
 Maintainer: SaimSuhailQu
 Section: Tweaks
+Description: Bzumm fix: anti-aliased 48k decimation, native 16k call units preferred, exact channel/stride, unity gain, exact 640B uplink framing, voice tests. Gateway app v0.5.8, XS v1.6.19.
+Architecture: iphoneos-arm64
+Version: 0.6.8
+Installed-Size: 260
+Filename: debs/com.simrelay.iphone7gateway_0.6.8_iphoneos-arm64.deb
+Size: 45918
+MD5sum: 445ccb3bb359b9a94f6052aa2c3c9fea
+SHA1: 660051e9fbcfdbf433e1bf7512d38897317f8b36
+SHA256: df17622c8e00b065b94757576c53cd835e43d05a8bc475567e28c8a6710e6a50
+
+Package: com.simrelay.iphone7gateway
+Name: SIM Relay iPhone 7 Gateway
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
+Author: SaimSuhailQu
+Maintainer: SaimSuhailQu
+Section: Tweaks
 Description: SIM Relay gateway hooks + root helper daemon for iPhone 7 (rootless): silent call control in callservicesd and 16 kHz call audio in mediaserverd.
 Architecture: iphoneos-arm64
 Version: 0.6.0
