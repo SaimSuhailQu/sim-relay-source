@@ -89,3 +89,17 @@ Size: 42796
 MD5sum: 9d22c200be471442016a9566e4ec7a1b
 SHA1: 16827b619f69b75e127d2798a0a1b51dc1c6daee
 SHA256: 42bb77e6261f6f07631a83b6a5a685a4e90035b45787f9609fe85ca66143fa87
+
+Package: com.simrelay.iphone7gateway
+Version: 0.6.6
+Architecture: iphoneos-arm64
+Maintainer: Saim
+Filename: debs/com.simrelay.iphone7gateway_0.6.6_iphoneos-arm64.deb
+Size: 44490
+MD5sum: ed26d77d511ad4cf7baf6116db8e2111
+SHA1: 49b00d13c33546302f899e2159962d59a4d37205
+SHA256: bdae5ae52365cd18ecbb4409a9b62a6fad91aa8b8e0470788b3559a1b63a1e84
+Section: Tweaks
+Description: SIM Relay iPhone 7 gateway tweak + bridge
+Name: SIM Relay iPhone 7 Gateway
+
