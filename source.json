@@ -11,16 +11,25 @@
       "bundleIdentifier": "com.simrelay.simRelayClient",
       "developerName": "Saim Suhail",
       "subtitle": "Your SIM number on a non-PTA iPhone",
-      "version": "1.6.21",
-      "versionDate": "2026-12-23",
-      "versionDescription": "Normal-call bypass (hook pass-through unless XS owns call) + kill switch + idle tone loudspeaker + audio-diag mode (Diag ON/Tone). Use gateway v0.5.10/deb 0.7.0.",
-      "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.21/sim-relay-client-v1.6.21.ipa",
+      "version": "1.6.22",
+      "versionDate": "2026-12-24",
+      "versionDescription": "Fix hardcoded 1.6.19 version label (now 1.6.22, Info.plist 1.6.22/46 CI-verified) + easy voice diagnosis: Settings > Call audio > Voice diagnosis (tone/loopback/mic/down/up/peak/route verdict). Use gateway v0.5.10/deb 0.7.0.",
+      "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.22/sim-relay-client-v1.6.22.ipa",
       "localizedDescription": "Use your SIM number on a non-PTA iPhone through a PTA-approved Android phone holding the SIM. Calls, SMS incl. OTPs, contacts and call log relay over Wi-Fi or internet. The SIM stays in the Android phone; the iPhone never registers on the mobile network.",
       "iconURL": "https://raw.githubusercontent.com/SaimSuhailQu/sim-relay-source/main/icon.png",
       "tintColor": "3CDC78",
-      "size": 7411996,
+      "size": 7418238,
       "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "1.6.22",
+          "buildVersion": "46",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.22/sim-relay-client-v1.6.22.ipa",
+          "size": 7418238,
+          "minOSVersion": "13.0",
+          "localizedDescription": "Fix hardcoded 1.6.19 version label (now 1.6.22, Info.plist 1.6.22/46 CI-verified) + easy voice diagnosis: Settings > Call audio > Voice diagnosis (tone/loopback/mic/down/up/peak/route verdict). Use gateway v0.5.10/deb 0.7.0."
+        },
         {
           "version": "1.6.21",
           "buildVersion": "45",
@@ -340,6 +349,15 @@
     }
   ],
   "news": [
+    {
+      "title": "SIM Relay v1.6.22",
+      "identifier": "v1.6.22",
+      "caption": "Fix hardcoded 1.6.19 version label (now 1.6.22, Info.plist 1.6.22/46 CI-verified) + easy voice diagnosis: Settings > Call audio > Voice diagnosis (tone/loopback/mic/down/up/peak/route verdict). Use gateway v0.5.10/deb 0.7.0.",
+      "date": "2026-12-24",
+      "tintColor": "3CDC78",
+      "notify": true,
+      "url": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.22/sim-relay-client-v1.6.22.ipa"
+    },
     {
       "title": "SIM Relay v1.6.21",
       "identifier": "v1.6.21",
