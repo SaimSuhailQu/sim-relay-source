@@ -11,16 +11,25 @@
       "bundleIdentifier": "com.simrelay.simRelayClient",
       "developerName": "Saim Suhail",
       "subtitle": "Your SIM number on a non-PTA iPhone",
-      "version": "1.6.17",
+      "version": "1.6.18",
       "versionDate": "2026-12-23",
-      "versionDescription": "Hangup cuts iPhone 7 + mic uplink fix",
-      "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.17/sim-relay-client-v1.6.17.ipa",
+      "versionDescription": "Down0/up0 fix: status0 no longer ends call while tel dial settling, mic hardware-format tap. Use gateway v0.5.7/deb 0.6.7.",
+      "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.18/sim-relay-client-v1.6.18.ipa",
       "localizedDescription": "Use your SIM number on a non-PTA iPhone through a PTA-approved Android phone holding the SIM. Calls, SMS incl. OTPs, contacts and call log relay over Wi-Fi or internet. The SIM stays in the Android phone; the iPhone never registers on the mobile network.",
       "iconURL": "https://raw.githubusercontent.com/SaimSuhailQu/sim-relay-source/main/icon.png",
       "tintColor": "3CDC78",
-      "size": 7405521,
+      "size": 7407362,
       "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "1.6.18",
+          "buildVersion": "42",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.18/sim-relay-client-v1.6.18.ipa",
+          "size": 7407362,
+          "minOSVersion": "13.0",
+          "localizedDescription": "Down0/up0 fix: status0 no longer ends call while tel dial settling, mic hardware-format tap. Use gateway v0.5.7/deb 0.6.7."
+        },
         {
           "version": "1.6.17",
           "buildVersion": "41",
@@ -313,6 +322,15 @@
     }
   ],
   "news": [
+    {
+      "title": "SIM Relay v1.6.18",
+      "identifier": "v1.6.18",
+      "caption": "Down0/up0 fix: status0 no longer ends call while tel dial settling, mic hardware-format tap. Use gateway v0.5.7/deb 0.6.7.",
+      "date": "2026-12-23",
+      "tintColor": "3CDC78",
+      "notify": true,
+      "url": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.18/sim-relay-client-v1.6.18.ipa"
+    },
     {
       "title": "SIM Relay v1.6.17",
       "identifier": "v1.6.17",
