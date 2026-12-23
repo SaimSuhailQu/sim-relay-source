@@ -103,3 +103,17 @@ Section: Tweaks
 Description: SIM Relay iPhone 7 gateway tweak + bridge
 Name: SIM Relay iPhone 7 Gateway
 
+Package: com.simrelay.iphone7gateway
+Version: 0.6.7
+Architecture: iphoneos-arm64
+Maintainer: SaimSuhailQu
+Author: SaimSuhailQu
+Section: Tweaks
+Name: SIM Relay iPhone 7 Gateway
+Description: SIM Relay gateway hooks + root helper daemon for iPhone 7 (rootless): status0 dial-settling fix (down0/up0), stale selected/feeder audio claim, hangup confirm. Bridge 0.3.9 inside.
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
+Filename: debs/com.simrelay.iphone7gateway_0.6.7_iphoneos-arm64.deb
+Size: 44912
+MD5sum: 2fc2bd973076a5b4b4f743e113c80ee0
+SHA1: 941a70c323640423f8db2a138dd1e70441bd0b92
+SHA256: 36237c3a49221df9bd0b28278ebc393bc097a95642a03431e0965ac7135d3c1a
