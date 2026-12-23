@@ -11,14 +11,14 @@
       "bundleIdentifier": "com.simrelay.simRelayClient",
       "developerName": "Saim Suhail",
       "subtitle": "Your SIM number on a non-PTA iPhone",
-      "version": "1.6.15",
+      "version": "1.6.17",
       "versionDate": "2026-12-23",
-      "versionDescription": "SIM Relay v1.6.15 \u2014 friendly diagnostics (plain summary + next step), peak-0 downlink fix with gateway v0.5.2/deb 0.6.2. Never v1.6.7-v1.6.10.",
-      "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.15/sim-relay-client.ipa",
+      "versionDescription": "Hangup cuts iPhone 7 + mic uplink fix",
+      "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.17/sim-relay-client-v1.6.17.ipa",
       "localizedDescription": "Use your SIM number on a non-PTA iPhone through a PTA-approved Android phone holding the SIM. Calls, SMS incl. OTPs, contacts and call log relay over Wi-Fi or internet. The SIM stays in the Android phone; the iPhone never registers on the mobile network.",
       "iconURL": "https://raw.githubusercontent.com/SaimSuhailQu/sim-relay-source/main/icon.png",
       "tintColor": "3CDC78",
-      "size": 7403496,
+      "size": 7405521,
       "minOSVersion": "13.0",
       "versions": [
         {
