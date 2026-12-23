@@ -11,16 +11,25 @@
       "bundleIdentifier": "com.simrelay.simRelayClient",
       "developerName": "Saim Suhail",
       "subtitle": "Your SIM number on a non-PTA iPhone",
-      "version": "1.6.14",
+      "version": "1.6.15",
       "versionDate": "2026-12-23",
-      "versionDescription": "SIM Relay v1.6.14 \u2014 silent-audio fix: XS playback gain+peak, use gateway v0.5.1/deb 0.6.1 per-unit format/AGC. Never v1.6.7-v1.6.10.",
-      "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.14/sim-relay-client.ipa",
+      "versionDescription": "SIM Relay v1.6.15 \u2014 friendly diagnostics (plain summary + next step), peak-0 downlink fix with gateway v0.5.2/deb 0.6.2. Never v1.6.7-v1.6.10.",
+      "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.15/sim-relay-client.ipa",
       "localizedDescription": "Use your SIM number on a non-PTA iPhone through a PTA-approved Android phone holding the SIM. Calls, SMS incl. OTPs, contacts and call log relay over Wi-Fi or internet. The SIM stays in the Android phone; the iPhone never registers on the mobile network.",
       "iconURL": "https://raw.githubusercontent.com/SaimSuhailQu/sim-relay-source/main/icon.png",
       "tintColor": "3CDC78",
-      "size": 7403278,
+      "size": 7403496,
       "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "1.6.15",
+          "buildVersion": "38",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.15/sim-relay-client.ipa",
+          "size": 7403496,
+          "minOSVersion": "13.0",
+          "localizedDescription": "SIM Relay v1.6.15 \u2014 friendly diagnostics (plain summary + next step), peak-0 downlink fix with gateway v0.5.2/deb 0.6.2. Never v1.6.7-v1.6.10."
+        },
         {
           "version": "1.6.14",
           "buildVersion": "38",
@@ -295,6 +304,14 @@
     }
   ],
   "news": [
+    {
+      "title": "SIM Relay v1.6.15 + gateway v0.5.2",
+      "identifier": "v1.6.15",
+      "caption": "Peak-0 downlink fix + friendly diagnostics both apps.",
+      "date": "2026-12-23",
+      "tintColor": "3CDC78",
+      "notify": true
+    },
     {
       "title": "v1.6.14 silent-audio fix",
       "identifier": "v1.6.14",

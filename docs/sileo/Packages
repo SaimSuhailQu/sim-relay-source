@@ -43,3 +43,17 @@ Size: 38696
 MD5sum: 6ccfec8370b57900a8f76d7069ca009c
 SHA1: 7a648996ca2c0bb353849d892af2fcfb2e126012
 SHA256: be5e50abb2afe2e00f6d7bb48eaa5f8299dd02974092010ce00e73858aab32c8
+
+Package: com.simrelay.iphone7gateway
+Version: 0.6.2
+Architecture: iphoneos-arm64
+Maintainer: SaimSuhailQu
+Author: SaimSuhailQu
+Section: Tweaks
+Description: SIM Relay gateway hooks + root helper daemon for iPhone 7 (rootless): silent call control in callservicesd and 16 kHz call audio in mediaserverd.
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
+Filename: debs/com.simrelay.iphone7gateway_0.6.2_iphoneos-arm64.deb
+Size: 39598
+MD5sum: 6c71d68378106561008d8be50ffa28a1
+SHA1: bd0946a542f9d5cd683d49f9458a746544673def
+SHA256: c031ceccc8bc873c43799c67841607e5d669863e0f195b83e2ed82262a7ca397
