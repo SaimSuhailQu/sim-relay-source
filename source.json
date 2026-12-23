@@ -11,16 +11,25 @@
    "bundleIdentifier": "com.simrelay.simRelayClient",
    "developerName": "Saim Suhail",
    "subtitle": "Your SIM number on a non-PTA iPhone",
-   "version": "1.6.12",
-   "versionDate": "2026-12-22",
-   "versionDescription": "SIM Relay v1.6.12 \u2014 iPhone 7 gateway battery/signal in status pill, audio fix with gateway v0.4.9 (single tel dial, downlink forwarded while dialing, iPhone 7 silent when XS owns call, incoming answer on XS). Never install v1.6.7-v1.6.10, v1.1.4 / v1.3.3.",
-   "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.12/sim-relay-client.ipa",
+   "version": "1.6.13",
+   "versionDate": "2026-12-23",
+   "versionDescription": "SIM Relay v1.6.13 \u2014 XS audio play fix: downlink plays + mic uplink in dialing/active owner, engine starts at dial, iPhone 7 signal/carrier. Use with gateway v0.5.0/deb 0.6.0. Never install v1.6.7-v1.6.10, v1.1.4 / v1.3.3.",
+   "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.13/sim-relay-client.ipa",
    "localizedDescription": "Use your SIM number on a non-PTA iPhone through a PTA-approved Android phone holding the SIM. Calls, SMS incl. OTPs, contacts and call log relay over Wi-Fi or internet. The SIM stays in the Android phone; the iPhone never registers on the mobile network.",
    "iconURL": "https://raw.githubusercontent.com/SaimSuhailQu/sim-relay-source/main/icon.png",
    "tintColor": "3CDC78",
-   "size": 7402072,
+   "size": 7402564,
    "minOSVersion": "13.0",
    "versions": [
+    {
+     "version": "1.6.13",
+     "buildVersion": "37",
+     "date": "2026-12-23T05:02:32Z",
+     "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.13/sim-relay-client.ipa",
+     "size": 7402564,
+     "minOSVersion": "13.0",
+     "localizedDescription": "SIM Relay v1.6.13 \u2014 XS audio play fix: downlink plays + mic uplink in dialing/active owner, engine starts at dial, iPhone 7 signal/carrier. Use with gateway v0.5.0/deb 0.6.0. Never install v1.6.7-v1.6.10, v1.1.4 / v1.3.3."
+    },
     {
      "version": "1.6.12",
      "buildVersion": "36",
@@ -277,6 +286,13 @@
   }
  ],
  "news": [
+  {
+   "title": "SIM Relay v1.6.13",
+   "identifier": "v1.6.13",
+   "caption": "SIM Relay v1.6.13 \u2014 XS audio play fix: downlink plays + mic uplink in dialing/active owner, engine starts at dial, iPhone 7 signal/carrier. Use with gateway v0.5.0/deb 0.6.0. Never install v1.6.7-v1.6.10, v1.1.4 / v1.3.3.",
+   "date": "2026-12-23",
+   "tintColor": "3CDC78"
+  },
   {
    "title": "SIM Relay v1.6.12 audio fix",
    "identifier": "v1.6.12",
