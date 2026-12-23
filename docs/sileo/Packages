@@ -4,6 +4,22 @@ Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
 Author: SaimSuhailQu
 Maintainer: SaimSuhailQu
 Section: Tweaks
+Description: Normal-call bypass + kill switch + audio-diag mode. Gateway app v0.5.10, XS v1.6.21.
+Architecture: iphoneos-arm64
+Version: 0.7.0
+Installed-Size: 280
+Filename: debs/com.simrelay.iphone7gateway_0.7.0_iphoneos-arm64.deb
+Size: 48722
+MD5sum: c5890485802a67800a980937fa0706b9
+SHA1: 8d3bbd4a5ae6d0ee233b1f0ae93875bfc7a6698b
+SHA256: f5b40fdc2116bb6d7ea8b26823ec011a22bb4eb27749b992f5a1984e9c1f90bc
+
+Package: com.simrelay.iphone7gateway
+Name: SIM Relay iPhone 7 Gateway
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
+Author: SaimSuhailQu
+Maintainer: SaimSuhailQu
+Section: Tweaks
 Description: Bzumm fix: anti-aliased 48k decimation, native 16k call units preferred, exact channel/stride, unity gain, exact 640B uplink framing, voice tests. Gateway app v0.5.8, XS v1.6.19.
 Architecture: iphoneos-arm64
 Version: 0.6.8
