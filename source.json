@@ -22,6 +22,15 @@
       "minOSVersion": "13.0",
       "versions": [
         {
+          "version": "1.6.17",
+          "buildVersion": "41",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.17/sim-relay-client-v1.6.17.ipa",
+          "size": 7405521,
+          "minOSVersion": "13.0",
+          "localizedDescription": "Hangup cuts iPhone 7 + mic uplink fix"
+        },
+        {
           "version": "1.6.15",
           "buildVersion": "38",
           "date": "2026-12-23",
@@ -304,6 +313,16 @@
     }
   ],
   "news": [
+    {
+      "title": "SIM Relay v1.6.17",
+      "identifier": "v1.6.17",
+      "caption": "Hangup + mic fix",
+      "date": "2026-12-23",
+      "tintColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/SaimSuhailQu/sim-relay-source/main/icon.png",
+      "url": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.17/sim-relay-client-v1.6.17.ipa",
+      "appID": "com.simrelay.simRelayClient"
+    },
     {
       "title": "SIM Relay v1.6.15 + gateway v0.5.2",
       "identifier": "v1.6.15",
