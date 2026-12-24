@@ -4,6 +4,22 @@ Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
 Author: SaimSuhailQu
 Maintainer: SaimSuhailQu
 Section: Tweaks
+Description: Repair-corruption + dial-refused fix: no self-symlink tweak, no helper self-kill mid-dpkg, multi-client control socket. Gateway app v0.5.12, XS v1.6.23.
+Architecture: iphoneos-arm64
+Version: 0.7.2
+Installed-Size: 276
+Filename: debs/com.simrelay.iphone7gateway_0.7.2_iphoneos-arm64.deb
+Size: 49618
+MD5sum: 08645723b6f100a4163a92107b86d49b
+SHA1: 33cd8779c4e21dd30d512c2c305de5f45d354a57
+SHA256: a97f113aa3ee87898cce79df7d201f19f7f2baa985f30802a8d3a3b13c6c2110
+
+Package: com.simrelay.iphone7gateway
+Name: SIM Relay iPhone 7 Gateway
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
+Author: SaimSuhailQu
+Maintainer: SaimSuhailQu
+Section: Tweaks
 Description: Tone fix: bridge 0.3.13 tone watcher + tone to all sessions + loopback precursor. Gateway app v0.5.11, XS v1.6.23.
 Architecture: iphoneos-arm64
 Version: 0.7.1
