@@ -4,6 +4,22 @@ Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
 Author: SaimSuhailQu
 Maintainer: SaimSuhailQu
 Section: Tweaks
+Description: Doctor false-culprit fix (None fields, flowing audio suppresses stale culprits), bridge 0.3.17. Gateway app v0.5.17, XS v1.6.25.
+Architecture: iphoneos-arm64
+Version: 0.7.7
+Installed-Size: 312
+Filename: debs/com.simrelay.iphone7gateway_0.7.7_iphoneos-arm64.deb
+Size: 61334
+MD5sum: 024d203fd7aa73b13f49bbae1cb233d3
+SHA1: 0f899b4589924c141af676951126d63facda9ee3
+SHA256: 2c8ee4fbe6f24687499f7d879d32992d1991cd7cf7cbd81a6b9dab9961e6acc7
+
+Package: com.simrelay.iphone7gateway
+Name: SIM Relay iPhone 7 Gateway
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
+Author: SaimSuhailQu
+Maintainer: SaimSuhailQu
+Section: Tweaks
 Description: hookMask=0 + 18766/18768 bind fix after reboot: dlopen/dlsym hook install with retry, bind retry forever. Gateway app v0.5.16, XS v1.6.24.
 Architecture: iphoneos-arm64
 Version: 0.7.6
