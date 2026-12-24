@@ -4,6 +4,22 @@ Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
 Author: SaimSuhailQu
 Maintainer: SaimSuhailQu
 Section: Tweaks
+Description: Async tel dial (no 10s openSensitiveURL block) + downlink wrong-unit/AGC fix. Gateway app v0.5.15, XS v1.6.24.
+Architecture: iphoneos-arm64
+Version: 0.7.5
+Installed-Size: 312
+Filename: debs/com.simrelay.iphone7gateway_0.7.5_iphoneos-arm64.deb
+Size: 59990
+MD5sum: 84739dcdb65f6ed848ecd785848b3216
+SHA1: 4f0017d8c95720a1a88c29d2e0f255fd0aca851f
+SHA256: 0886119e22c508df3c1aff560f5107af10bf2bb4247542229e9bee824e530c0e
+
+Package: com.simrelay.iphone7gateway
+Name: SIM Relay iPhone 7 Gateway
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
+Author: SaimSuhailQu
+Maintainer: SaimSuhailQu
+Section: Tweaks
 Description: User gateway update v0.5.13/deb 0.7.3/bridge 0.3.14: audio/control hook, helper and bridge updates. Gateway app v0.5.13, XS v1.6.23.
 Architecture: iphoneos-arm64
 Version: 0.7.3
