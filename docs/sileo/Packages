@@ -4,6 +4,22 @@ Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
 Author: SaimSuhailQu
 Maintainer: SaimSuhailQu
 Section: Tweaks
+Description: hookMask=0 + 18766/18768 bind fix after reboot: dlopen/dlsym hook install with retry, bind retry forever. Gateway app v0.5.16, XS v1.6.24.
+Architecture: iphoneos-arm64
+Version: 0.7.6
+Installed-Size: 312
+Filename: debs/com.simrelay.iphone7gateway_0.7.6_iphoneos-arm64.deb
+Size: 60656
+MD5sum: 650111e31138a5cfb1dc5b5dff08d1bc
+SHA1: 3b7b8e02a51d0abcc72693d142af303b6cefe480
+SHA256: 9ab8bce126cdbb14316acca8f65da19a941b9d7a45600bec649f9ae0b8c81256
+
+Package: com.simrelay.iphone7gateway
+Name: SIM Relay iPhone 7 Gateway
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
+Author: SaimSuhailQu
+Maintainer: SaimSuhailQu
+Section: Tweaks
 Description: Async tel dial (no 10s openSensitiveURL block) + downlink wrong-unit/AGC fix. Gateway app v0.5.15, XS v1.6.24.
 Architecture: iphoneos-arm64
 Version: 0.7.5
