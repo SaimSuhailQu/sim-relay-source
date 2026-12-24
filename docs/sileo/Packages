@@ -4,6 +4,22 @@ Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
 Author: SaimSuhailQu
 Maintainer: SaimSuhailQu
 Section: Tweaks
+Description: Tone fix: bridge 0.3.13 tone watcher + tone to all sessions + loopback precursor. Gateway app v0.5.11, XS v1.6.23.
+Architecture: iphoneos-arm64
+Version: 0.7.1
+Installed-Size: 276
+Filename: debs/com.simrelay.iphone7gateway_0.7.1_iphoneos-arm64.deb
+Size: 49074
+MD5sum: 8c37d9f3726aa5cacf53c0784585c28d
+SHA1: 8554d60a04717826b2d4ae948aa8334b935d1105
+SHA256: ba99ea547dc85d861dac2753194d3f19e57b92acaad28eb8225a6b1945fe6aeb
+
+Package: com.simrelay.iphone7gateway
+Name: SIM Relay iPhone 7 Gateway
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
+Author: SaimSuhailQu
+Maintainer: SaimSuhailQu
+Section: Tweaks
 Description: Normal-call bypass + kill switch + audio-diag mode. Gateway app v0.5.10, XS v1.6.21.
 Architecture: iphoneos-arm64
 Version: 0.7.0
