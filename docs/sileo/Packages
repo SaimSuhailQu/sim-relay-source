@@ -245,3 +245,18 @@ Size: 44912
 MD5sum: 2fc2bd973076a5b4b4f743e113c80ee0
 SHA1: 941a70c323640423f8db2a138dd1e70441bd0b92
 SHA256: 36237c3a49221df9bd0b28278ebc393bc097a95642a03431e0965ac7135d3c1a
+
+Package: com.simrelay.iphone7gateway
+Version: 0.7.10
+Architecture: iphoneos-arm64
+Maintainer: SaimSuhailQu
+Author: SaimSuhailQu
+Section: Tweaks
+Name: SIM Relay iPhone 7 Gateway
+Description: SIM Relay gateway v0.5.20: normal-call bypass priority, relay-only speaker/mic mute, Doctor diag/secret fixes. Bridge 0.3.19 inside.
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
+Filename: debs/com.simrelay.iphone7gateway_0.7.10_iphoneos-arm64.deb
+Size: 62264
+MD5sum: 75e59c684c8b000a9e6fe7a09f531b57
+SHA1: bf9e5bfd2591603c8846152ed01868aed73912bd
+SHA256: 21a2c838f6bd7f6374368fbe84bd6e94dd7b6e0a4f218ee25162da6934a27b93
