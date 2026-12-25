@@ -1,4 +1,19 @@
 Package: com.simrelay.iphone7gateway
+Version: 0.7.12
+Architecture: iphoneos-arm64
+Maintainer: SaimSuhailQu
+Author: SaimSuhailQu
+Section: Tweaks
+Name: SIM Relay iPhone 7 Gateway
+Description: SIM Relay gateway v0.5.22 mic+speaker fix: single XS mic inject unit, uplink AGC, gateway speaker always zeroed during relay, normal calls untouched. Bridge 0.3.20 inside. Use XS v1.6.27.
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
+Filename: debs/com.simrelay.iphone7gateway_0.7.12_iphoneos-arm64.deb
+Size: 63394
+MD5sum: 978e85328911211bba54f0edc637d73b
+SHA1: 987345adb2b9ffbda949011f41adb526747f6339
+SHA256: 5fac3d67dc2bde8eab4561ecc726596b7386c82c0161348381a6a91ae6310c9f
+
+Package: com.simrelay.iphone7gateway
 Version: 0.7.11
 Architecture: iphoneos-arm64
 Maintainer: SaimSuhailQu
