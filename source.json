@@ -11,16 +11,25 @@
    "bundleIdentifier": "com.simrelay.simRelayClient",
    "developerName": "Saim Suhail",
    "subtitle": "Your SIM number on a non-PTA iPhone",
-   "version": "1.6.26",
+   "version": "1.6.27",
    "versionDate": "2026-12-25",
-   "versionDescription": "Silence/delay/duplicate fix: play-on-arrival (v1.6.25 prime muted XS), live-edge flush >320ms, duplicate frame drop, mic AGC. Use Android v1.7.12 / iPhone 7 gateway v0.5.20.",
-   "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.26/sim-relay-client-v1.6.26.ipa",
+   "versionDescription": "Multi-client/multi-gateway isolation: owner-only audio/control, relay targeted routing, non-owner call guard. Use iPhone 7 gateway v0.5.21/deb 0.7.11.",
+   "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.27/sim-relay-client-v1.6.27.ipa",
    "localizedDescription": "Use your SIM number on a non-PTA iPhone through a PTA-approved Android phone holding the SIM. Calls, SMS incl. OTPs, contacts and call log relay over Wi-Fi or internet. The SIM stays in the Android phone; the iPhone never registers on the mobile network.",
    "iconURL": "https://raw.githubusercontent.com/SaimSuhailQu/sim-relay-source/main/icon.png",
    "tintColor": "3CDC78",
-   "size": 7426108,
+   "size": 7428021,
    "minOSVersion": "13.0",
    "versions": [
+    {
+     "version": "1.6.27",
+     "buildVersion": "51",
+     "date": "2026-12-25",
+     "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.27/sim-relay-client-v1.6.27.ipa",
+     "size": 7428021,
+     "minOSVersion": "13.0",
+     "localizedDescription": "Multi-client/multi-gateway isolation: owner-only audio/control, relay targeted routing, non-owner call guard. Use iPhone 7 gateway v0.5.21/deb 0.7.11."
+    },
     {
      "version": "1.6.26",
      "buildVersion": "50",
@@ -385,6 +394,15 @@
   }
  ],
  "news": [
+  {
+   "title": "SIM Relay v1.6.27",
+   "identifier": "v1.6.27",
+   "caption": "Multi-client/multi-gateway isolation: owner-only audio/control, relay targeted routing, non-owner call guard. Use iPhone 7 gateway v0.5.21/deb 0.7.11.",
+   "date": "2026-12-25",
+   "tintColor": "3CDC78",
+   "notify": true,
+   "url": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.27/sim-relay-client-v1.6.27.ipa"
+  },
   {
    "title": "SIM Relay v1.6.23",
    "identifier": "v1.6.23",
