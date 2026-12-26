@@ -1,4 +1,19 @@
 Package: com.simrelay.iphone7gateway
+Version: 0.7.16
+Architecture: iphoneos-arm64
+Maintainer: SaimSuhailQu
+Author: SaimSuhailQu
+Section: Tweaks
+Name: SIM Relay iPhone 7 Gateway
+Description: SIM Relay gateway v0.5.26 audio fix: one downlink source, uplink jitter buffer, Doctor recent-peak/live legs, separate pages. Bridge 0.3.24 inside. Use XS v1.6.28. Userspace Reboot after install.
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
+Filename: debs/com.simrelay.iphone7gateway_0.7.16_iphoneos-arm64.deb
+Size: 66042
+MD5sum: 400a81185ee20c953a678c97d8ad4049
+SHA1: 93de9c924ad4be5d80a24d55dd0cc91fec0dca51
+SHA256: b29a11ef2781819400e0ae7407cfc7967fd71919ba8bed95ad443b7ff59eb64f
+
+Package: com.simrelay.iphone7gateway
 Version: 0.7.14
 Architecture: iphoneos-arm64
 Maintainer: SaimSuhailQu
