@@ -11,16 +11,25 @@
    "bundleIdentifier": "com.simrelay.simRelayClient",
    "developerName": "Saim Suhail",
    "subtitle": "Your SIM number on a non-PTA iPhone",
-   "version": "1.6.28",
+   "version": "1.6.30",
    "versionDate": "2026-12-26",
-   "versionDescription": "SIM Relay v1.6.28 \u2014 jitter buffer + gap concealment, Doctor voice-quality leg, separate Home/Relay/SIMs/Logs/More Settings pages. Use gateway v0.5.26.",
-   "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.28/sim-relay-client-v1.6.28.ipa",
+   "versionDescription": "SIM Relay v1.6.30 \u2014 stale owner/session cleanup (second call after first) + internet relay fix (hello2 resend, 12s handshake). Use iPhone 7 gateway v0.5.28/deb 0.7.18, Oppo v1.7.27. Skip v1.6.29/v0.5.27.",
+   "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.30/sim-relay-client-v1.6.30.ipa",
    "localizedDescription": "Use your SIM number on a non-PTA iPhone through a PTA-approved Android phone holding the SIM. Calls, SMS incl. OTPs, contacts and call log relay over Wi-Fi or internet. The SIM stays in the Android phone; the iPhone never registers on the mobile network.",
    "iconURL": "https://raw.githubusercontent.com/SaimSuhailQu/sim-relay-source/main/icon.png",
    "tintColor": "3CDC78",
-   "size": 7428624,
+   "size": 7430044,
    "minOSVersion": "13.0",
    "versions": [
+    {
+     "version": "1.6.30",
+     "buildVersion": "54",
+     "date": "2026-12-26T11:26:24Z",
+     "downloadURL": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.30/sim-relay-client-v1.6.30.ipa",
+     "size": 7430044,
+     "minOSVersion": "13.0",
+     "localizedDescription": "SIM Relay v1.6.30 \u2014 stale owner/session cleanup (second call after first) + internet relay fix (hello2 resend, 12s handshake). Use iPhone 7 gateway v0.5.28/deb 0.7.18, Oppo v1.7.27. Skip v1.6.29/v0.5.27."
+    },
     {
      "version": "1.6.28",
      "buildVersion": "52",
@@ -403,6 +412,15 @@
   }
  ],
  "news": [
+  {
+   "title": "SIM Relay v1.6.30",
+   "identifier": "v1.6.30",
+   "caption": "SIM Relay v1.6.30 \u2014 stale owner/session cleanup (second call after first) + internet relay fix (hello2 resend, 12s handshake). Use iPhone 7 gateway v0.5.28/deb 0.7.18, Oppo v1.7.27. Skip v1.6.29/v0.5.27.",
+   "date": "2026-12-26",
+   "tintColor": "3CDC78",
+   "notify": true,
+   "url": "https://github.com/SaimSuhailQu/sim-relay-source/releases/download/v1.6.30/sim-relay-client-v1.6.30.ipa"
+  },
   {
    "title": "SIM Relay v1.6.27",
    "identifier": "v1.6.27",

@@ -1,4 +1,19 @@
 Package: com.simrelay.iphone7gateway
+Version: 0.7.18
+Architecture: iphoneos-arm64
+Maintainer: SaimSuhailQu
+Author: SaimSuhailQu
+Section: Tweaks
+Name: SIM Relay iPhone 7 Gateway
+Description: SIM Relay gateway v0.5.28: stale owner/session cleanup (second call works) + internet relay ping/dead-socket watchdog. Bridge 0.3.26 inside. Use XS v1.6.30. Userspace Reboot after install.
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
+Filename: debs/com.simrelay.iphone7gateway_0.7.18_iphoneos-arm64.deb
+Size: 67528
+MD5sum: ccb64a0f556bedba2bd6c1b919b7bd67
+SHA1: ab79b06b71d753bfdf9354b86d07b6f37bfd9a25
+SHA256: e838fd273762719db93fa9d506a1f3541cfe96601ca752cd0ab4314380b95c30
+
+Package: com.simrelay.iphone7gateway
 Version: 0.7.16
 Architecture: iphoneos-arm64
 Maintainer: SaimSuhailQu
