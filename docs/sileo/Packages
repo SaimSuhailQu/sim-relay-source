@@ -1,4 +1,19 @@
 Package: com.simrelay.iphone7gateway
+Version: 0.7.14
+Architecture: iphoneos-arm64
+Maintainer: SaimSuhailQu
+Author: SaimSuhailQu
+Section: Tweaks
+Name: SIM Relay iPhone 7 Gateway
+Description: SIM Relay gateway v0.5.24 No Service fix: tweak no longer injects into CommCenter/audiomxd/InCallService/MobilePhone, no telephony signal probing, no daemon SIGKILL; clients count shows real phones only. Bridge 0.3.22 inside. Use XS v1.6.27. Userspace Reboot after install.
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, python3
+Filename: debs/com.simrelay.iphone7gateway_0.7.14_iphoneos-arm64.deb
+Size: 63558
+MD5sum: 34b9c19dc593daf19682e00c4bf27547
+SHA1: 3a741516dfbf5fc860c9bae885790c2ed06a9e9b
+SHA256: bbab6e34191a6e3dace66a1f9265d3cde55a0bc250d4bf2742284514c0cde79a
+
+Package: com.simrelay.iphone7gateway
 Version: 0.7.12
 Architecture: iphoneos-arm64
 Maintainer: SaimSuhailQu
