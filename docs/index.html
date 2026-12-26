@@ -427,7 +427,7 @@ function attempt(paths, idx, s) {
   const path = paths[idx];
   const label = path === 'local' ? 'Same Wi-Fi' : 'Internet relay';
   const url = path === 'internet'
-    ? s.relay.replace(/\/$/, '') + '/?room=' + encodeURIComponent(s.code) + '&role=client'
+    ? s.relay.replace(/\/$/, '') + '/?room=' + encodeURIComponent(s.code) + '&role=client&d=' + encodeURIComponent(deviceId)
     : 'ws://' + s.host + ':8765';
   try { if (S.ws) S.ws.close(); } catch (e) {}
   S.connected = false; S.authed = false; S.path = ''; S.session = null;
@@ -490,7 +490,7 @@ function attemptFailed(paths, idx, s, gen) {
   }
 }
 async function beginAuth(o, path, s, clientSalt) {
-  if (S.authed) return; // duplicate ack must not reset a live session
+  if (S.authed || S.session) return; // duplicate ack must not reset the handshaking session
   try {
     const keys = await deriveKeys(S.code, S.secret, b64decode(o.gwSalt), clientSalt);
     S.session = new SimSession(deviceId, keys);
